@@ -1,0 +1,18 @@
+[package]
+name = "ara238"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 238 Jornalismo Comunitário — notícias locais com checagem e ética, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara238"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara238"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
