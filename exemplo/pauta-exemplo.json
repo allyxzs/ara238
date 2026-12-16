@@ -1,0 +1,17 @@
+{
+  "manchete": "Feira livre muda para a rua das Flores no domingo",
+  "linha_fina": "Mudança vale por três meses, enquanto a avenida central passa por recapeamento.",
+  "texto": "A feira livre de domingo do Jardim Aurora muda neste fim de semana para a rua das Flores, entre as ruas Um e Quatro, a partir das 6h. Segundo a associação dos feirantes, as 48 barracas serão montadas no mesmo formato, com corredor central para pedestres. A secretaria de trânsito informou que a rua ficará interditada para carros das 4h às 15h e que agentes vão orientar os motoristas nos cruzamentos. Moradores da rua das Flores pediram atenção ao barulho na montagem, e os feirantes se comprometeram a começar depois das 5h30.",
+  "fontes": [
+    {"nome": "Associação dos Feirantes", "tipo": "comunidade", "confirmou": true},
+    {"nome": "Secretaria de Trânsito", "tipo": "órgão público", "confirmou": true},
+    {"nome": "Moradora da rua das Flores", "tipo": "testemunha", "confirmou": true}
+  ],
+  "checagens": {
+    "outro_lado_ouvido": true,
+    "dados_conferidos": true,
+    "foto_creditada": false,
+    "menor_identificado": false,
+    "fonte_anonima_unica": false
+  }
+}
