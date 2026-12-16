@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<rect width="800" height="480" fill="#0c0c0c"/>
+<rect x="40" y="36" width="720" height="2" fill="#e8dcc3"/>
+<text x="60" y="78" fill="#f5eedd" font-size="27" font-family="serif" font-weight="bold">ARA 238 · Jornalismo Comunitário</text>
+<text x="60" y="108" fill="#b8a888" font-size="15" font-family="sans-serif">Mutirão reforma a quadra do Jardim Aurora no sábado</text>
+<rect x="40" y="124" width="720" height="1" fill="#574f3d"/>
+<text x="60" y="166" fill="#f5eedd" font-size="34" font-family="serif" font-weight="bold">85/100</text>
+<text x="190" y="166" fill="#b8a888" font-size="16" font-family="sans-serif">pronta para publicar · 3 fontes independentes · 0 alertas de ética</text>
+<text x="60" y="201" fill="#e8dcc3" font-size="17" font-family="monospace">✓</text><text x="92" y="201" fill="#e8dcc3" font-size="16" font-family="sans-serif">Duas ou mais fontes independentes confirmaram</text>
+<text x="60" y="235" fill="#e8dcc3" font-size="17" font-family="monospace">✓</text><text x="92" y="235" fill="#e8dcc3" font-size="16" font-family="sans-serif">Outro lado ouvido (direito de resposta)</text>
+<text x="60" y="269" fill="#e8dcc3" font-size="17" font-family="monospace">✓</text><text x="92" y="269" fill="#e8dcc3" font-size="16" font-family="sans-serif">Números e datas conferidos na fonte primária</text>
+<text x="60" y="303" fill="#e8dcc3" font-size="17" font-family="monospace">✓</text><text x="92" y="303" fill="#e8dcc3" font-size="16" font-family="sans-serif">Foto com crédito e autorização</text>
+<text x="60" y="337" fill="#e8dcc3" font-size="17" font-family="monospace">✓</text><text x="92" y="337" fill="#e8dcc3" font-size="16" font-family="sans-serif">Manchete fiel ao texto (sem exagero)</text>
+<text x="60" y="371" fill="#e8dcc3" font-size="17" font-family="monospace">✓</text><text x="92" y="371" fill="#e8dcc3" font-size="16" font-family="sans-serif">Texto responde o quê, quem, quando e onde</text>
+<text x="60" y="405" fill="#ff5a5a" font-size="17" font-family="monospace">✗</text><text x="92" y="405" fill="#e8dcc3" font-size="16" font-family="sans-serif">Sem dados pessoais de fontes no texto</text>
+<text x="60" y="452" fill="#8a7d63" font-size="13" font-family="sans-serif">demo fictícia local · checagem de apoio, o editor decide</text>
+</svg>
